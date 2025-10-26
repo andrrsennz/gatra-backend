@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: gatra_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: gatra_admin
+      POSTGRES_PASSWORD: gatra_password
+      POSTGRES_DB: gatra_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  pgadmin:
+    image: dpage/pgadmin4:8.6
+    container_name: gatra_pgadmin
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@gatra.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+
+volumes:
+  pgdata:
+  pgadmin_data:

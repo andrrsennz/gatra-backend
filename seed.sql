@@ -1,0 +1,12 @@
+INSERT INTO dummy_inagov_records 
+(nama, nip, asal_instansi, jabatan, golongan, pangkat, tmt_pns, status_aktif, nik, tanggal_lahir) VALUES
+('Andre Silvius Battu', '200005032025061005', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '9117042003000002', '2000-05-03'),
+('Benno Putra Sitinjak', '199204252025061003', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Pranata Komputer Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '1271142504920008', '1992-04-25'),
+('Erni Juraida', '199210232019022004', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/b', 'Penata Muda Tk. I', '2020-02-01', 'Aktif', '1102106310920001', '1992-10-23'),
+('Rizky Pratama', '199403192023211004', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Pranata Komputer Pertama', 'IX', 'Penata Muda', '2023-07-01', 'Aktif', '3174041903940003', '1994-03-19'),
+('Nabila Hanum', '199709062025062007', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '1307044609970003', '1997-09-06'),
+('Rifannisa Bahar', '199810312025062006', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '3216067110980012', '1998-10-31'),
+('Idham Nur Khohar', '199906302025061004', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '3305193006990001', '1999-06-30'),
+('Annisa Rahmadhani Angesti', '200001032025062010', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '3175074301001002', '2000-01-03'),
+('Arief Farhan Maulana', '200005242025061005', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '6171032405000002', '2000-05-24'),
+('Gratio Ignatius Sani Beribe', '200206192025061002', 'Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi', 'Analis Kebijakan Pertama', 'III/a', 'Penata Muda', NULL, 'Aktif', '5371021906020001', '2002-06-19');
